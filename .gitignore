@@ -36,3 +36,16 @@ build/
 
 ### Mac OS ###
 .DS_Store
+/apk files/
+/.idea/.gitignore
+/.idea/copilot.data.migration.agent.xml
+/.idea/copilot.data.migration.ask.xml
+/.idea/copilot.data.migration.ask2agent.xml
+/.idea/copilot.data.migration.edit.xml
+/.idea/deviceManager.xml
+/.idea/caches/deviceStreaming.xml
+/.idea/encodings.xml
+/.idea/git_toolbox_blame.xml
+/.idea/git_toolbox_prj.xml
+/.idea/misc.xml
+/.idea/vcs.xml
