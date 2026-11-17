@@ -11,6 +11,7 @@ Below are few of the software/platform/api we need to setup.
 2. [Node](/src/setup/NODE_SETUP.MD)
 3. [Appium](/src/setup/APPIUM_SETUP.MD)
 4. [Android SDK](/src/setup/ANDROID_SDK_SETUP.MD)
+5. [Connect Real Device in Wireless Mode](/src/setup/REAL_DEVICE_WIRELESS_MODE_SETUP.MD)
 
 
 
