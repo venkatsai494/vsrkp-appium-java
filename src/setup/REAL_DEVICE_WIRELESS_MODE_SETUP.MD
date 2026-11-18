@@ -1,0 +1,16 @@
+# Setting Up a Real Android Device for Appium Testing Using Wireless Debugging
+
+This guide explains how to connect a physical Android device to your computer wirelessly using **ADB (Android Debug Bridge)**, mirror the device using Android Studio, and configure Appium Inspector to execute automation tests on the real device.
+
+## 1. Enable Developer Options on the Real Device
+
+Before connecting your Android device to your computer, you need to enable Developer Options.
+
+### General Android Devices
+
+1. Open **Settings** on your Android device.
+2. Navigate to **About Device** (the name may vary depending on the manufacturer).
+3. Locate **Build Number**.
+4. Tap **Build Number** approximately 7–8 times until you see a message confirming that Developer Options have been enabled.
+5. If prompted, enter your device PIN, password, or pattern.
+
