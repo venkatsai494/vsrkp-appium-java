@@ -14,3 +14,19 @@ Before connecting your Android device to your computer, you need to enable Devel
 4. Tap **Build Number** approximately 7–8 times until you see a message confirming that Developer Options have been enabled.
 5. If prompted, enter your device PIN, password, or pattern.
 
+### Samsung Devices
+
+For Samsung devices, follow these steps:
+
+1. Open **Settings**.
+2. Navigate to **About Phone**.
+3. Select **Software Information**.
+4. Locate **Build Number**.
+5. Tap **Build Number** 8 times.
+6. Enter your device PIN, password, or pattern when prompted.
+
+Once Developer Options are enabled:
+
+1. Navigate back to the main **Settings** screen.
+2. Scroll down to find **Developer Options**, usually located just below About Phone.
+3. Open Developer Options.
