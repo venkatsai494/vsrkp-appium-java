@@ -30,3 +30,37 @@ Once Developer Options are enabled:
 1. Navigate back to the main **Settings** screen.
 2. Scroll down to find **Developer Options**, usually located just below About Phone.
 3. Open Developer Options.
+
+## 2. Enable Wireless Debugging
+
+Once Developer Options are enabled, configure Wireless Debugging.
+
+1. Open **Developer Options**.
+2. Locate **Wireless Debugging**.
+3. Toggle Wireless Debugging to **ON**.
+4. Open the Wireless Debugging settings.
+
+You should see two pairing options:
+
+- **Pair Device with QR Code**
+- **Pair Device with Pairing Code**
+
+5. Select **Pair Device with Pairing Code**.
+
+Your device will display pairing information similar to the following:
+
+**Example:**
+
+```text
+Pair with Device
+
+Wi-Fi pairing code
+
+778204
+
+IP address and port
+
+192.168.0.103:43879
+```
+
+Keep this screen open because you will need the pairing code and IP address with port number to establish the ADB connection.
