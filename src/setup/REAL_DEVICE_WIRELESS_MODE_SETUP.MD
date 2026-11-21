@@ -64,3 +64,32 @@ IP address and port
 ```
 
 Keep this screen open because you will need the pairing code and IP address with port number to establish the ADB connection.
+
+## 3. Pair the Android Device Using ADB
+
+Now that Wireless Debugging is enabled, open **Command Prompt** on your computer.
+
+Make sure that ADB is installed and accessible through your system PATH.
+
+Execute the following command using the IP address and port displayed on your Android device:
+
+```bash
+adb pair 192.168.0.103:43879
+```
+
+When prompted, enter the Wi-Fi pairing code displayed on your device:
+
+```text
+Enter pairing code: 778204
+```
+
+If the pairing is successful, you should see an output similar to the following:
+
+```text
+Successfully paired to 192.168.0.103:43879
+[guid=adb-RZCW20SZQ3K-p0ZnFw]
+```
+
+This confirms that your computer has successfully paired with your Android device.
+
+**Note:** The IP address, port number, and pairing code shown above are examples. Always use the values displayed on your actual device.
