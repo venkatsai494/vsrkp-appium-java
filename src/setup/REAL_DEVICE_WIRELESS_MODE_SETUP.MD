@@ -93,3 +93,36 @@ Successfully paired to 192.168.0.103:43879
 This confirms that your computer has successfully paired with your Android device.
 
 **Note:** The IP address, port number, and pairing code shown above are examples. Always use the values displayed on your actual device.
+
+
+## 4. Verify the ADB Connection
+
+After successfully pairing the device, execute the following command in Command Prompt:
+
+```bash
+adb devices
+```
+
+If the connection is successful, you should see an output similar to this:
+
+```text
+List of devices attached
+
+adb-RZCW20SZQ3K-p0ZnFw._adb-tls-connect._tcp    device
+```
+
+The `device` status indicates that your Android device is successfully connected and available for ADB commands.
+
+**Important:** Pairing and connecting are two separate operations. If your device does not appear after pairing, open the Wireless Debugging screen and check the IP address and port listed under the device connection information. Then execute:
+
+```bash
+adb connect <IP_ADDRESS>:<PORT>
+```
+
+For example:
+
+```bash
+adb connect 192.168.0.103:45678
+```
+
+Run `adb devices` again to verify the connection.
