@@ -126,3 +126,25 @@ adb connect 192.168.0.103:45678
 ```
 
 Run `adb devices` again to verify the connection.
+
+## 5. Mirror the Real Device Using Android Studio
+
+Once the physical device is connected successfully through ADB, you can access it through Android Studio.
+
+1. Open **Android Studio**.
+2. Navigate to **Device Manager**.
+3. Locate your connected physical Android device.
+4. You should see your real device listed alongside your configured Android Virtual Devices (AVDs).
+
+Unlike virtual devices, which provide a **Start** button, connected physical devices provide a **Start Mirroring** option.
+
+5. Click **Start Mirroring**.
+
+Android Studio will start mirroring your physical device on your computer.
+
+You can now:
+- View the real device screen directly in Android Studio.
+- Interact with the device using your computer.
+- Perform operations on the device while monitoring its screen.
+
+This is particularly useful when debugging and executing Appium automation tests on physical devices.
