@@ -148,3 +148,24 @@ You can now:
 - Perform operations on the device while monitoring its screen.
 
 This is particularly useful when debugging and executing Appium automation tests on physical devices.
+## 6. Configure Appium Inspector for the Real Device
+
+After connecting the physical device through ADB, the next step is to configure Appium Inspector to establish an automation session.
+
+1. Open **Appium Inspector**.
+2. Create a new capabilities configuration, similar to the one you use for your Android Virtual Device.
+3. Update the `appium:deviceName` capability to specify the actual device name instead of the virtual device name.
+4. Provide the APK file path that you want to install and test.
+
+For example, the following capabilities can be used:
+
+```json
+{
+  "platformName": "Android",
+  "appium:automationName": "uiautomator2",
+  "appium:deviceName": "samsung SM-M336BU",
+  "appium:app": "G:\\My Projects\\vsrkp-appium-java\\apk files\\Android_Appium_Demo.apk"
+}
+```
+
+**Important:** Replace the device name and APK file path with the appropriate values for your environment.
