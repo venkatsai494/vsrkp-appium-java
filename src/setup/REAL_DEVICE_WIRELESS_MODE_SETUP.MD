@@ -169,3 +169,19 @@ For example, the following capabilities can be used:
 ```
 
 **Important:** Replace the device name and APK file path with the appropriate values for your environment.
+## 7. Start the Appium Inspector Session
+
+Once you have configured the capabilities:
+
+1. Click **Start Session** in Appium Inspector.
+2. Appium Inspector will attempt to establish an automation session with your connected physical Android device.
+3. It will initiate the APK installation process on the real device.
+4. Your Android device may display a confirmation or permission prompt to allow the application installation.
+
+In some cases, you may need to authenticate the installation using your device's biometric authentication, such as fingerprint verification.
+
+**Important:** You must physically authenticate on your Android device when prompted. This authentication cannot be completed remotely through Android Studio mirroring or Appium Inspector.
+
+Once you approve the installation and the session starts successfully, Appium Inspector will display the application screen and its UI hierarchy.
+
+You can now inspect UI elements, identify locators, and interact with the application on your physical Android device.
