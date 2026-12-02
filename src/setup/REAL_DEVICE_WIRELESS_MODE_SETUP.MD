@@ -185,3 +185,14 @@ In some cases, you may need to authenticate the installation using your device's
 Once you approve the installation and the session starts successfully, Appium Inspector will display the application screen and its UI hierarchy.
 
 You can now inspect UI elements, identify locators, and interact with the application on your physical Android device.
+
+## 8. Disable Developer Options After Testing
+
+Once you have completed your testing, you can disable Developer Options if you no longer need them.
+
+1. Open **Settings**.
+2. Navigate to **Developer Options**.
+3. Toggle the Developer Options switch to **OFF**.
+4. You can also turn off **Wireless Debugging** independently.
+
+Disabling Developer Options will prevent further developer-level debugging access until you enable it again.
