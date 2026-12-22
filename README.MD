@@ -18,4 +18,4 @@ Below are few of the software/platform/api we need to setup.
 ### Resources
 [Playlist by Code Studio](https://www.youtube.com/playlist?list=PLnNg6KqJ3HGjH1qaJ50FoUmXPGnXbQZu7)
 
-APK file used: [Android_Appium_Demo.apk](https://github.com/Skill2Lead/AndroidDemoApp/blob/main/Android_Appium_Demo.apk)
+APK file used: [Android_Appium_Demo.apk](https://github.com/Skill2Lead/AndroidDemoApp/blob/main/Android_Appium_Demo.apk), [com.google.android.calculator-7.6.apk](https://freeapk.mobi/calculator/download/)
