@@ -1,4 +1,4 @@
-package demo;
+package test.java.demo;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.remote.DesiredCapabilities;
@@ -13,7 +13,7 @@ import io.appium.java_client.android.AndroidDriver;
 
 public class CalculatorTest {
     @Test
-    public static void calculatorValidation(String[] args) throws InterruptedException, MalformedURLException {
+    public static void calculatorValidation() throws InterruptedException, MalformedURLException {
         System.out.println("Hello world");
         DesiredCapabilities dc = new DesiredCapabilities();
         dc.setCapability("platformName", "Android");
