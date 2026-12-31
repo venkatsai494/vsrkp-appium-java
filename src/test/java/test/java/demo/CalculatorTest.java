@@ -32,7 +32,7 @@ public class CalculatorTest {
     }
 
     @Test
-    public static void calculatorValidation() throws InterruptedException {
+    public static void calculatorAddValidation() throws InterruptedException {
         System.out.println("Hello world");
         Thread.sleep(5000);
         System.out.println("Application is launched");
